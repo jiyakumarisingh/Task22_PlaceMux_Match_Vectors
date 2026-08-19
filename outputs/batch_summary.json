@@ -1,0 +1,8 @@
+{
+    "students": 50,
+    "jobs": 20,
+    "total_combinations": 1000,
+    "threshold_eligible_matches": 402,
+    "no_matches": 598,
+    "average_match_score_percent": 93.94
+}

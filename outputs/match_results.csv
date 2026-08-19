@@ -1,0 +1,1001 @@
+student_id,job_id,match_score,match_score_percent,passed_skills,total_skills,threshold_eligible,decision,match_vector,summary
+S001,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S001,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S001,J003,0.9667,96.67,3,4,False,NO_MATCH,"[1.0, 1.0, 0.8667, 1.0]",Student does not meet the required threshold for: nlp.
+S001,J004,0.9481,94.81,3,5,False,NO_MATCH,"[1.0, 0.9714, 1.0, 0.7692, 1.0]","Student does not meet the required threshold for: fastapi, cloud."
+S001,J005,0.8143,81.43,1,3,False,NO_MATCH,"[0.8, 0.6429, 1.0]","Student does not meet the required threshold for: javascript, react."
+S001,J006,0.9111,91.11,2,3,False,NO_MATCH,"[0.7333, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S001,J007,0.9938,99.38,3,4,False,NO_MATCH,"[1.0, 0.975, 1.0, 1.0]",Student does not meet the required threshold for: machine_learning.
+S001,J008,0.9857,98.57,4,5,False,NO_MATCH,"[1.0, 1.0, 0.9286, 1.0, 1.0]",Student does not meet the required threshold for: nlp.
+S001,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S001,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S001,J011,0.9067,90.67,2,4,False,NO_MATCH,"[1.0, 0.96, 0.6667, 1.0]","Student does not meet the required threshold for: sql, cloud."
+S001,J012,0.9,90.0,3,5,False,NO_MATCH,"[0.8571, 0.6429, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S001,J013,0.9867,98.67,2,3,False,NO_MATCH,"[0.96, 1.0, 1.0]",Student does not meet the required threshold for: sql.
+S001,J014,0.9531,95.31,3,4,False,NO_MATCH,"[1.0, 0.8125, 1.0, 1.0]",Student does not meet the required threshold for: nlp.
+S001,J015,0.9767,97.67,3,4,False,NO_MATCH,"[1.0, 0.9067, 1.0, 1.0]",Student does not meet the required threshold for: fastapi.
+S001,J016,0.8958,89.58,2,3,False,NO_MATCH,"[0.6875, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S001,J017,0.9583,95.83,3,4,False,NO_MATCH,"[1.0, 1.0, 0.8333, 1.0]",Student does not meet the required threshold for: cloud.
+S001,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S001,J019,0.7708,77.08,1,3,False,NO_MATCH,"[0.75, 0.5625, 1.0]","Student does not meet the required threshold for: javascript, react."
+S001,J020,0.9371,93.71,3,5,False,NO_MATCH,"[1.0, 1.0, 0.9714, 0.7143, 1.0]","Student does not meet the required threshold for: fastapi, cloud."
+S002,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S002,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S002,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S002,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S002,J005,0.7682,76.82,1,3,False,NO_MATCH,"[0.7333, 0.5714, 1.0]","Student does not meet the required threshold for: javascript, react."
+S002,J006,0.9333,93.33,2,3,False,NO_MATCH,"[0.8, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S002,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S002,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S002,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S002,J010,0.9821,98.22,3,4,False,NO_MATCH,"[1.0, 0.9286, 1.0, 1.0]",Student does not meet the required threshold for: django.
+S002,J011,0.9833,98.33,3,4,False,NO_MATCH,"[1.0, 1.0, 0.9333, 1.0]",Student does not meet the required threshold for: cloud.
+S002,J012,0.8714,87.14,3,5,False,NO_MATCH,"[0.7857, 0.5714, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S002,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S002,J014,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S002,J015,0.99,99.0,3,4,False,NO_MATCH,"[1.0, 0.96, 1.0, 1.0]",Student does not meet the required threshold for: fastapi.
+S002,J016,0.9167,91.67,2,3,False,NO_MATCH,"[0.75, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S002,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S002,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S002,J019,0.7292,72.92,1,3,False,NO_MATCH,"[0.6875, 0.5, 1.0]","Student does not meet the required threshold for: javascript, react."
+S002,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S003,J001,0.9255,92.55,2,4,False,NO_MATCH,"[0.9286, 1.0, 0.7733, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S003,J002,0.9567,95.67,3,4,False,NO_MATCH,"[1.0, 1.0, 0.8267, 1.0]",Student does not meet the required threshold for: data_analysis.
+S003,J003,0.8393,83.93,1,4,False,NO_MATCH,"[0.9286, 0.8286, 0.6, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S003,J004,0.8797,87.97,2,5,False,NO_MATCH,"[0.8667, 0.6857, 1.0, 0.8462, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S003,J005,0.9905,99.05,2,3,False,NO_MATCH,"[1.0, 0.9714, 1.0]",Student does not meet the required threshold for: react.
+S003,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S003,J007,0.8558,85.58,1,4,False,NO_MATCH,"[0.8125, 0.725, 0.8857, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S003,J008,0.7934,79.34,1,5,False,NO_MATCH,"[0.8125, 0.7733, 0.6429, 0.7385, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S003,J009,0.9119,91.19,1,4,False,NO_MATCH,"[0.9286, 1.0, 0.8923, 0.8267]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S003,J010,0.9107,91.07,2,4,False,NO_MATCH,"[0.9286, 0.7143, 1.0, 1.0]","Student does not meet the required threshold for: python, django."
+S003,J011,0.8872,88.72,0,4,False,NO_MATCH,"[0.9286, 0.9333, 0.7333, 0.9538]","Student does not meet the required threshold for: python, sql, cloud, data_analysis."
+S003,J012,0.9943,99.43,4,5,False,NO_MATCH,"[1.0, 0.9714, 1.0, 1.0, 1.0]",Student does not meet the required threshold for: react.
+S003,J013,0.9028,90.28,1,3,False,NO_MATCH,"[0.9333, 0.775, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S003,J014,0.7891,78.91,0,4,False,NO_MATCH,"[0.8667, 0.5625, 0.7733, 0.9538]","Student does not meet the required threshold for: python, nlp, machine_learning, data_analysis."
+S003,J015,0.8767,87.67,2,4,False,NO_MATCH,"[0.8667, 0.64, 1.0, 1.0]","Student does not meet the required threshold for: python, fastapi."
+S003,J016,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S003,J017,0.9185,91.85,1,4,False,NO_MATCH,"[0.9286, 0.8286, 0.9167, 1.0]","Student does not meet the required threshold for: python, machine_learning, cloud."
+S003,J018,0.896,89.6,1,4,False,NO_MATCH,"[0.9286, 0.8286, 0.8267, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S003,J019,0.9292,92.92,1,3,False,NO_MATCH,"[0.9375, 0.85, 1.0]","Student does not meet the required threshold for: javascript, react."
+S003,J020,0.8114,81.14,1,5,False,NO_MATCH,"[0.8125, 0.7733, 0.6857, 0.7857, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S004,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S004,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S004,J003,0.9833,98.33,3,4,False,NO_MATCH,"[1.0, 1.0, 0.9333, 1.0]",Student does not meet the required threshold for: nlp.
+S004,J004,0.9846,98.46,4,5,False,NO_MATCH,"[1.0, 1.0, 1.0, 0.9231, 1.0]",Student does not meet the required threshold for: cloud.
+S004,J005,0.8841,88.41,1,3,False,NO_MATCH,"[0.8667, 0.7857, 1.0]","Student does not meet the required threshold for: javascript, react."
+S004,J006,0.8889,88.89,2,3,False,NO_MATCH,"[0.6667, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S004,J007,0.9781,97.81,2,4,False,NO_MATCH,"[0.975, 0.9375, 1.0, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S004,J008,0.995,99.5,4,5,False,NO_MATCH,"[0.975, 1.0, 1.0, 1.0, 1.0]",Student does not meet the required threshold for: python.
+S004,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S004,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S004,J011,0.95,95.0,3,4,False,NO_MATCH,"[1.0, 1.0, 0.8, 1.0]",Student does not meet the required threshold for: cloud.
+S004,J012,0.9429,94.29,3,5,False,NO_MATCH,"[0.9286, 0.7857, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S004,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S004,J014,0.9688,96.88,3,4,False,NO_MATCH,"[1.0, 0.875, 1.0, 1.0]",Student does not meet the required threshold for: nlp.
+S004,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S004,J016,0.875,87.5,2,3,False,NO_MATCH,"[0.625, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S004,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S004,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S004,J019,0.8333,83.33,1,3,False,NO_MATCH,"[0.8125, 0.6875, 1.0]","Student does not meet the required threshold for: javascript, react."
+S004,J020,0.9664,96.64,3,5,False,NO_MATCH,"[0.975, 1.0, 1.0, 0.8571, 1.0]","Student does not meet the required threshold for: python, cloud."
+S005,J001,0.8464,84.64,2,4,False,NO_MATCH,"[0.7857, 1.0, 0.6, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S005,J002,0.8768,87.68,1,4,False,NO_MATCH,"[0.9167, 0.8571, 0.7333, 1.0]","Student does not meet the required threshold for: python, sql, data_analysis."
+S005,J003,0.7238,72.38,1,4,False,NO_MATCH,"[0.7857, 0.6429, 0.4667, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S005,J004,0.8205,82.05,2,5,False,NO_MATCH,"[0.7333, 0.6, 1.0, 0.7692, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S005,J005,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S005,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S005,J007,0.7397,73.97,0,4,False,NO_MATCH,"[0.6875, 0.5625, 0.7857, 0.9231]","Student does not meet the required threshold for: python, machine_learning, data_analysis, sql."
+S005,J008,0.6867,68.67,1,5,False,NO_MATCH,"[0.6875, 0.6, 0.5, 0.6462, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S005,J009,0.7671,76.71,0,4,False,NO_MATCH,"[0.7857, 0.8571, 0.6923, 0.7333]","Student does not meet the required threshold for: python, sql, machine_learning, data_analysis."
+S005,J010,0.82,82.0,1,4,False,NO_MATCH,"[0.7857, 0.5714, 0.9231, 1.0]","Student does not meet the required threshold for: python, django, sql."
+S005,J011,0.7747,77.47,0,4,False,NO_MATCH,"[0.7857, 0.8, 0.6667, 0.8462]","Student does not meet the required threshold for: python, sql, cloud, data_analysis."
+S005,J012,0.9833,98.33,4,5,False,NO_MATCH,"[1.0, 1.0, 0.9167, 1.0, 1.0]",Student does not meet the required threshold for: python.
+S005,J013,0.8292,82.92,1,3,False,NO_MATCH,"[0.8, 0.6875, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S005,J014,0.6542,65.42,0,4,False,NO_MATCH,"[0.7333, 0.4375, 0.6, 0.8462]","Student does not meet the required threshold for: python, nlp, machine_learning, data_analysis."
+S005,J015,0.8041,80.41,1,4,False,NO_MATCH,"[0.7333, 0.56, 0.9231, 1.0]","Student does not meet the required threshold for: python, fastapi, sql."
+S005,J016,0.9744,97.44,2,3,False,NO_MATCH,"[1.0, 0.9231, 1.0]",Student does not meet the required threshold for: sql.
+S005,J017,0.8155,81.55,1,4,False,NO_MATCH,"[0.7857, 0.6429, 0.8333, 1.0]","Student does not meet the required threshold for: python, machine_learning, cloud."
+S005,J018,0.7712,77.12,0,4,False,NO_MATCH,"[0.7857, 0.6429, 0.7333, 0.9231]","Student does not meet the required threshold for: python, machine_learning, data_analysis, sql."
+S005,J019,0.9792,97.92,2,3,False,NO_MATCH,"[1.0, 0.9375, 1.0]",Student does not meet the required threshold for: react.
+S005,J020,0.7204,72.04,1,5,False,NO_MATCH,"[0.6875, 0.6, 0.6, 0.7143, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S006,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S006,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S006,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S006,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S006,J005,0.7222,72.22,1,3,False,NO_MATCH,"[0.6667, 0.5, 1.0]","Student does not meet the required threshold for: javascript, react."
+S006,J006,0.8667,86.67,2,3,False,NO_MATCH,"[0.6, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S006,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S006,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S006,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S006,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S006,J011,0.99,99.0,3,4,False,NO_MATCH,"[1.0, 1.0, 0.96, 1.0]",Student does not meet the required threshold for: cloud.
+S006,J012,0.8429,84.29,3,5,False,NO_MATCH,"[0.7143, 0.5, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S006,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S006,J014,0.9969,99.69,3,4,False,NO_MATCH,"[1.0, 0.9875, 1.0, 1.0]",Student does not meet the required threshold for: nlp.
+S006,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S006,J016,0.8542,85.42,2,3,False,NO_MATCH,"[0.5625, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S006,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S006,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S006,J019,0.6875,68.75,1,3,False,NO_MATCH,"[0.625, 0.4375, 1.0]","Student does not meet the required threshold for: javascript, react."
+S006,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S007,J001,0.9667,96.67,3,4,False,NO_MATCH,"[1.0, 1.0, 0.8667, 1.0]",Student does not meet the required threshold for: machine_learning.
+S007,J002,0.9662,96.62,2,4,False,NO_MATCH,"[1.0, 0.9714, 0.8933, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S007,J003,0.9155,91.55,2,4,False,NO_MATCH,"[1.0, 0.9286, 0.7333, 1.0]","Student does not meet the required threshold for: machine_learning, nlp."
+S007,J004,0.9542,95.42,2,5,False,NO_MATCH,"[0.96, 0.8571, 1.0, 0.9538, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S007,J005,0.9867,98.67,2,3,False,NO_MATCH,"[0.96, 1.0, 1.0]",Student does not meet the required threshold for: javascript.
+S007,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S007,J007,0.9174,91.74,1,4,False,NO_MATCH,"[0.9, 0.8125, 0.9571, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S007,J008,0.8951,89.51,1,5,False,NO_MATCH,"[0.9, 0.8667, 0.7857, 0.9231, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S007,J009,0.9662,96.62,2,4,False,NO_MATCH,"[1.0, 0.9714, 1.0, 0.8933]","Student does not meet the required threshold for: sql, data_analysis."
+S007,J010,0.9571,95.71,3,4,False,NO_MATCH,"[1.0, 0.8286, 1.0, 1.0]",Student does not meet the required threshold for: django.
+S007,J011,0.9333,93.33,2,4,False,NO_MATCH,"[1.0, 0.9067, 0.8267, 1.0]","Student does not meet the required threshold for: sql, cloud."
+S007,J012,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S007,J013,0.9147,91.47,1,3,False,NO_MATCH,"[0.9067, 0.8375, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S007,J014,0.8785,87.85,1,4,False,NO_MATCH,"[0.96, 0.6875, 0.8667, 1.0]","Student does not meet the required threshold for: python, nlp, machine_learning."
+S007,J015,0.94,94.0,2,4,False,NO_MATCH,"[0.96, 0.8, 1.0, 1.0]","Student does not meet the required threshold for: python, fastapi."
+S007,J016,0.9917,99.17,2,3,False,NO_MATCH,"[0.975, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S007,J017,0.9821,98.22,3,4,False,NO_MATCH,"[1.0, 0.9286, 1.0, 1.0]",Student does not meet the required threshold for: machine_learning.
+S007,J018,0.9555,95.55,2,4,False,NO_MATCH,"[1.0, 0.9286, 0.8933, 1.0]","Student does not meet the required threshold for: machine_learning, data_analysis."
+S007,J019,0.925,92.5,1,3,False,NO_MATCH,"[0.9, 0.875, 1.0]","Student does not meet the required threshold for: javascript, react."
+S007,J020,0.9019,90.19,1,5,False,NO_MATCH,"[0.9, 0.8667, 0.8571, 0.8857, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S008,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S008,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S008,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S008,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S008,J005,0.9301,93.01,1,3,False,NO_MATCH,"[0.9333, 0.8571, 1.0]","Student does not meet the required threshold for: javascript, react."
+S008,J006,0.9556,95.56,2,3,False,NO_MATCH,"[0.8667, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S008,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S008,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S008,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S008,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S008,J011,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S008,J012,0.9714,97.14,4,5,False,NO_MATCH,"[1.0, 0.8571, 1.0, 1.0, 1.0]",Student does not meet the required threshold for: react.
+S008,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S008,J014,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S008,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S008,J016,0.9375,93.75,2,3,False,NO_MATCH,"[0.8125, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S008,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S008,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S008,J019,0.875,87.5,1,3,False,NO_MATCH,"[0.875, 0.75, 1.0]","Student does not meet the required threshold for: javascript, react."
+S008,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S009,J001,0.8601,86.01,1,4,False,NO_MATCH,"[0.8571, 0.9167, 0.6667, 1.0]","Student does not meet the required threshold for: python, sql, machine_learning."
+S009,J002,0.8631,86.31,2,4,False,NO_MATCH,"[1.0, 0.7857, 0.6667, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S009,J003,0.7762,77.62,1,4,False,NO_MATCH,"[0.8571, 0.7143, 0.5333, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S009,J004,0.7904,79.04,1,5,False,NO_MATCH,"[0.8, 0.5429, 0.9167, 0.6923, 1.0]","Student does not meet the required threshold for: python, fastapi, sql, cloud."
+S009,J005,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S009,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S009,J007,0.7339,73.39,0,4,False,NO_MATCH,"[0.75, 0.625, 0.7143, 0.8462]","Student does not meet the required threshold for: python, machine_learning, data_analysis, sql."
+S009,J008,0.7145,71.45,1,5,False,NO_MATCH,"[0.75, 0.6667, 0.5714, 0.5846, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S009,J009,0.7697,76.97,0,4,False,NO_MATCH,"[0.8571, 0.7857, 0.7692, 0.6667]","Student does not meet the required threshold for: python, sql, machine_learning, data_analysis."
+S009,J010,0.8008,80.08,1,4,False,NO_MATCH,"[0.8571, 0.5, 0.8462, 1.0]","Student does not meet the required threshold for: python, django, sql."
+S009,J011,0.7399,73.99,0,4,False,NO_MATCH,"[0.8571, 0.7333, 0.6, 0.7692]","Student does not meet the required threshold for: python, sql, cloud, data_analysis."
+S009,J012,0.9833,98.33,4,5,False,NO_MATCH,"[1.0, 1.0, 1.0, 0.9167, 1.0]",Student does not meet the required threshold for: sql.
+S009,J013,0.7861,78.61,1,3,False,NO_MATCH,"[0.7333, 0.625, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S009,J014,0.684,68.4,0,4,False,NO_MATCH,"[0.8, 0.5, 0.6667, 0.7692]","Student does not meet the required threshold for: python, nlp, machine_learning, data_analysis."
+S009,J015,0.7882,78.82,1,4,False,NO_MATCH,"[0.8, 0.5067, 0.8462, 1.0]","Student does not meet the required threshold for: python, fastapi, sql."
+S009,J016,0.9487,94.87,2,3,False,NO_MATCH,"[1.0, 0.8462, 1.0]",Student does not meet the required threshold for: sql.
+S009,J017,0.8304,83.03,1,4,False,NO_MATCH,"[0.8571, 0.7143, 0.75, 1.0]","Student does not meet the required threshold for: python, machine_learning, cloud."
+S009,J018,0.7711,77.11,0,4,False,NO_MATCH,"[0.8571, 0.7143, 0.6667, 0.8462]","Student does not meet the required threshold for: python, machine_learning, data_analysis, sql."
+S009,J019,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S009,J020,0.7205,72.05,1,5,False,NO_MATCH,"[0.75, 0.6667, 0.5429, 0.6429, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S010,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S010,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S010,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S010,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S010,J005,0.847,84.7,1,3,False,NO_MATCH,"[0.8267, 0.7143, 1.0]","Student does not meet the required threshold for: javascript, react."
+S010,J006,0.9244,92.44,2,3,False,NO_MATCH,"[0.7733, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S010,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S010,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S010,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S010,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S010,J011,0.9667,96.67,3,4,False,NO_MATCH,"[1.0, 1.0, 0.8667, 1.0]",Student does not meet the required threshold for: cloud.
+S010,J012,0.92,92.0,3,5,False,NO_MATCH,"[0.8857, 0.7143, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S010,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S010,J014,0.9844,98.44,3,4,False,NO_MATCH,"[1.0, 0.9375, 1.0, 1.0]",Student does not meet the required threshold for: nlp.
+S010,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S010,J016,0.9083,90.83,2,3,False,NO_MATCH,"[0.725, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S010,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S010,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S010,J019,0.8,80.0,1,3,False,NO_MATCH,"[0.775, 0.625, 1.0]","Student does not meet the required threshold for: javascript, react."
+S010,J020,0.9857,98.57,4,5,False,NO_MATCH,"[1.0, 1.0, 1.0, 0.9286, 1.0]",Student does not meet the required threshold for: cloud.
+S011,J001,0.9567,95.67,3,4,False,NO_MATCH,"[1.0, 1.0, 0.8267, 1.0]",Student does not meet the required threshold for: machine_learning.
+S011,J002,0.98,98.0,3,4,False,NO_MATCH,"[1.0, 1.0, 0.92, 1.0]",Student does not meet the required threshold for: data_analysis.
+S011,J003,0.9147,91.47,2,4,False,NO_MATCH,"[1.0, 0.8857, 0.7733, 1.0]","Student does not meet the required threshold for: machine_learning, nlp."
+S011,J004,0.9199,91.99,2,5,False,NO_MATCH,"[0.9333, 0.7429, 1.0, 0.9231, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S011,J005,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S011,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S011,J007,0.9089,90.89,1,4,False,NO_MATCH,"[0.875, 0.775, 0.9857, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S011,J008,0.8661,86.61,1,5,False,NO_MATCH,"[0.875, 0.8267, 0.8286, 0.8, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S011,J009,0.9685,96.84,2,4,False,NO_MATCH,"[1.0, 1.0, 0.9538, 0.92]","Student does not meet the required threshold for: machine_learning, data_analysis."
+S011,J010,0.9464,94.64,3,4,False,NO_MATCH,"[1.0, 0.7857, 1.0, 1.0]",Student does not meet the required threshold for: django.
+S011,J011,0.9467,94.67,2,4,False,NO_MATCH,"[1.0, 0.9867, 0.8, 1.0]","Student does not meet the required threshold for: sql, cloud."
+S011,J012,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S011,J013,0.9497,94.97,1,3,False,NO_MATCH,"[0.9867, 0.8625, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S011,J014,0.8713,87.13,1,4,False,NO_MATCH,"[0.9333, 0.725, 0.8267, 1.0]","Student does not meet the required threshold for: python, nlp, machine_learning."
+S011,J015,0.9066,90.66,2,4,False,NO_MATCH,"[0.9333, 0.6933, 1.0, 1.0]","Student does not meet the required threshold for: python, fastapi."
+S011,J016,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S011,J017,0.9714,97.14,3,4,False,NO_MATCH,"[1.0, 0.8857, 1.0, 1.0]",Student does not meet the required threshold for: machine_learning.
+S011,J018,0.9514,95.14,2,4,False,NO_MATCH,"[1.0, 0.8857, 0.92, 1.0]","Student does not meet the required threshold for: machine_learning, data_analysis."
+S011,J019,0.9583,95.83,1,3,False,NO_MATCH,"[0.975, 0.9, 1.0]","Student does not meet the required threshold for: javascript, react."
+S011,J020,0.8603,86.03,1,5,False,NO_MATCH,"[0.875, 0.8267, 0.7429, 0.8571, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S012,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S012,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S012,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S012,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S012,J005,0.8197,81.97,1,3,False,NO_MATCH,"[0.7733, 0.6857, 1.0]","Student does not meet the required threshold for: javascript, react."
+S012,J006,0.8978,89.78,2,3,False,NO_MATCH,"[0.6933, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S012,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S012,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S012,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S012,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S012,J011,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S012,J012,0.9029,90.29,3,5,False,NO_MATCH,"[0.8286, 0.6857, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S012,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S012,J014,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S012,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S012,J016,0.8833,88.33,2,3,False,NO_MATCH,"[0.65, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S012,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S012,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S012,J019,0.775,77.5,1,3,False,NO_MATCH,"[0.725, 0.6, 1.0]","Student does not meet the required threshold for: javascript, react."
+S012,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S013,J001,0.9428,94.28,2,4,False,NO_MATCH,"[0.9714, 1.0, 0.8, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S013,J002,0.9455,94.55,2,4,False,NO_MATCH,"[1.0, 0.9286, 0.8533, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S013,J003,0.8804,88.05,1,4,False,NO_MATCH,"[0.9714, 0.8571, 0.6933, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S013,J004,0.9027,90.27,2,5,False,NO_MATCH,"[0.9067, 0.7143, 1.0, 0.8923, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S013,J005,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S013,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S013,J007,0.8786,87.86,1,4,False,NO_MATCH,"[0.85, 0.75, 0.9143, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S013,J008,0.8324,83.24,1,5,False,NO_MATCH,"[0.85, 0.8, 0.7429, 0.7692, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S013,J009,0.9191,91.91,0,4,False,NO_MATCH,"[0.9714, 0.9286, 0.9231, 0.8533]","Student does not meet the required threshold for: python, sql, machine_learning, data_analysis."
+S013,J010,0.9036,90.36,2,4,False,NO_MATCH,"[0.9714, 0.6429, 1.0, 1.0]","Student does not meet the required threshold for: python, django."
+S013,J011,0.899,89.9,0,4,False,NO_MATCH,"[0.9714, 0.8667, 0.7733, 0.9846]","Student does not meet the required threshold for: python, sql, cloud, data_analysis."
+S013,J012,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S013,J013,0.8889,88.89,1,3,False,NO_MATCH,"[0.8667, 0.8, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S013,J014,0.8353,83.53,0,4,False,NO_MATCH,"[0.9067, 0.65, 0.8, 0.9846]","Student does not meet the required threshold for: python, nlp, machine_learning, data_analysis."
+S013,J015,0.8933,89.33,2,4,False,NO_MATCH,"[0.9067, 0.6667, 1.0, 1.0]","Student does not meet the required threshold for: python, fastapi."
+S013,J016,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S013,J017,0.9488,94.88,1,4,False,NO_MATCH,"[0.9714, 0.8571, 0.9667, 1.0]","Student does not meet the required threshold for: python, machine_learning, cloud."
+S013,J018,0.9204,92.05,1,4,False,NO_MATCH,"[0.9714, 0.8571, 0.8533, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S013,J019,0.9917,99.17,2,3,False,NO_MATCH,"[1.0, 0.975, 1.0]",Student does not meet the required threshold for: react.
+S013,J020,0.8386,83.86,1,5,False,NO_MATCH,"[0.85, 0.8, 0.7143, 0.8286, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S014,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S014,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S014,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S014,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S014,J005,0.9118,91.18,1,3,False,NO_MATCH,"[0.9067, 0.8286, 1.0]","Student does not meet the required threshold for: javascript, react."
+S014,J006,0.9422,94.22,2,3,False,NO_MATCH,"[0.8267, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S014,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S014,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S014,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S014,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S014,J011,0.9833,98.33,3,4,False,NO_MATCH,"[1.0, 1.0, 0.9333, 1.0]",Student does not meet the required threshold for: cloud.
+S014,J012,0.96,96.0,3,5,False,NO_MATCH,"[0.9714, 0.8286, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S014,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S014,J014,0.9906,99.06,3,4,False,NO_MATCH,"[1.0, 0.9625, 1.0, 1.0]",Student does not meet the required threshold for: nlp.
+S014,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S014,J016,0.925,92.5,2,3,False,NO_MATCH,"[0.775, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S014,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S014,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S014,J019,0.8583,85.83,1,3,False,NO_MATCH,"[0.85, 0.725, 1.0]","Student does not meet the required threshold for: javascript, react."
+S014,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S015,J001,0.8671,86.72,2,4,False,NO_MATCH,"[0.8286, 1.0, 0.64, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S015,J002,0.9031,90.31,1,4,False,NO_MATCH,"[0.9667, 0.8857, 0.76, 1.0]","Student does not meet the required threshold for: python, sql, data_analysis."
+S015,J003,0.7686,76.86,1,4,False,NO_MATCH,"[0.8286, 0.6857, 0.56, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S015,J004,0.8309,83.09,2,5,False,NO_MATCH,"[0.7733, 0.6429, 1.0, 0.7385, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S015,J005,0.954,95.4,1,3,False,NO_MATCH,"[0.9333, 0.9286, 1.0]","Student does not meet the required threshold for: javascript, react."
+S015,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S015,J007,0.7733,77.33,0,4,False,NO_MATCH,"[0.725, 0.6, 0.8143, 0.9538]","Student does not meet the required threshold for: python, machine_learning, data_analysis, sql."
+S015,J008,0.7315,73.15,1,5,False,NO_MATCH,"[0.725, 0.64, 0.6, 0.6923, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S015,J009,0.8032,80.32,0,4,False,NO_MATCH,"[0.8286, 0.8857, 0.7385, 0.76]","Student does not meet the required threshold for: python, sql, machine_learning, data_analysis."
+S015,J010,0.8813,88.13,1,4,False,NO_MATCH,"[0.8286, 0.7429, 0.9538, 1.0]","Student does not meet the required threshold for: python, django, sql."
+S015,J011,0.7931,79.31,0,4,False,NO_MATCH,"[0.8286, 0.8267, 0.64, 0.8769]","Student does not meet the required threshold for: python, sql, cloud, data_analysis."
+S015,J012,0.9791,97.91,3,5,False,NO_MATCH,"[1.0, 0.9286, 0.9667, 1.0, 1.0]","Student does not meet the required threshold for: react, python."
+S015,J013,0.8464,84.64,1,3,False,NO_MATCH,"[0.8267, 0.7125, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S015,J014,0.7038,70.38,0,4,False,NO_MATCH,"[0.7733, 0.525, 0.64, 0.8769]","Student does not meet the required threshold for: python, nlp, machine_learning, data_analysis."
+S015,J015,0.8318,83.18,1,4,False,NO_MATCH,"[0.7733, 0.6, 0.9538, 1.0]","Student does not meet the required threshold for: python, fastapi, sql."
+S015,J016,0.9638,96.38,1,3,False,NO_MATCH,"[0.9375, 0.9538, 1.0]","Student does not meet the required threshold for: java, sql."
+S015,J017,0.8286,82.86,1,4,False,NO_MATCH,"[0.8286, 0.6857, 0.8, 1.0]","Student does not meet the required threshold for: python, machine_learning, cloud."
+S015,J018,0.807,80.7,0,4,False,NO_MATCH,"[0.8286, 0.6857, 0.76, 0.9538]","Student does not meet the required threshold for: python, machine_learning, data_analysis, sql."
+S015,J019,0.8958,89.58,1,3,False,NO_MATCH,"[0.875, 0.8125, 1.0]","Student does not meet the required threshold for: javascript, react."
+S015,J020,0.7387,73.87,1,5,False,NO_MATCH,"[0.725, 0.64, 0.6429, 0.6857, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S016,J001,0.9833,98.33,3,4,False,NO_MATCH,"[1.0, 1.0, 0.9333, 1.0]",Student does not meet the required threshold for: machine_learning.
+S016,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S016,J003,0.97,97.0,3,4,False,NO_MATCH,"[1.0, 1.0, 0.88, 1.0]",Student does not meet the required threshold for: nlp.
+S016,J004,0.9938,99.38,4,5,False,NO_MATCH,"[1.0, 1.0, 1.0, 0.9692, 1.0]",Student does not meet the required threshold for: cloud.
+S016,J005,0.8476,84.76,1,3,False,NO_MATCH,"[0.8, 0.7429, 1.0]","Student does not meet the required threshold for: javascript, react."
+S016,J006,0.9111,91.11,2,3,False,NO_MATCH,"[0.7333, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S016,J007,0.9563,95.62,2,4,False,NO_MATCH,"[0.95, 0.875, 1.0, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S016,J008,0.9652,96.52,2,5,False,NO_MATCH,"[0.95, 0.9333, 0.9429, 1.0, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S016,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S016,J010,0.9929,99.28,3,4,False,NO_MATCH,"[1.0, 0.9714, 1.0, 1.0]",Student does not meet the required threshold for: django.
+S016,J011,0.9533,95.33,2,4,False,NO_MATCH,"[1.0, 0.9733, 0.84, 1.0]","Student does not meet the required threshold for: sql, cloud."
+S016,J012,0.92,92.0,3,5,False,NO_MATCH,"[0.8571, 0.7429, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S016,J013,0.9828,98.28,1,3,False,NO_MATCH,"[0.9733, 0.975, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S016,J014,0.9396,93.96,2,4,False,NO_MATCH,"[1.0, 0.825, 0.9333, 1.0]","Student does not meet the required threshold for: nlp, machine_learning."
+S016,J015,0.99,99.0,3,4,False,NO_MATCH,"[1.0, 0.96, 1.0, 1.0]",Student does not meet the required threshold for: fastapi.
+S016,J016,0.8958,89.58,2,3,False,NO_MATCH,"[0.6875, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S016,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S016,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S016,J019,0.8,80.0,1,3,False,NO_MATCH,"[0.75, 0.65, 1.0]","Student does not meet the required threshold for: javascript, react."
+S016,J020,0.9567,95.67,2,5,False,NO_MATCH,"[0.95, 0.9333, 1.0, 0.9, 1.0]","Student does not meet the required threshold for: python, machine_learning, cloud."
+S017,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S017,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S017,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S017,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S017,J005,0.9765,97.65,1,3,False,NO_MATCH,"[0.9867, 0.9429, 1.0]","Student does not meet the required threshold for: javascript, react."
+S017,J006,0.9778,97.78,2,3,False,NO_MATCH,"[0.9333, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S017,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S017,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S017,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S017,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S017,J011,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S017,J012,0.9886,98.86,4,5,False,NO_MATCH,"[1.0, 0.9429, 1.0, 1.0, 1.0]",Student does not meet the required threshold for: react.
+S017,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S017,J014,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S017,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S017,J016,0.9583,95.83,2,3,False,NO_MATCH,"[0.875, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S017,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S017,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S017,J019,0.9167,91.67,1,3,False,NO_MATCH,"[0.925, 0.825, 1.0]","Student does not meet the required threshold for: javascript, react."
+S017,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S018,J001,0.9967,99.67,3,4,False,NO_MATCH,"[1.0, 1.0, 0.9867, 1.0]",Student does not meet the required threshold for: machine_learning.
+S018,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S018,J003,0.99,99.0,3,4,False,NO_MATCH,"[1.0, 1.0, 0.96, 1.0]",Student does not meet the required threshold for: nlp.
+S018,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S018,J005,0.8844,88.44,1,3,False,NO_MATCH,"[0.8533, 0.8, 1.0]","Student does not meet the required threshold for: javascript, react."
+S018,J006,0.9333,93.33,2,3,False,NO_MATCH,"[0.8, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S018,J007,0.9812,98.12,3,4,False,NO_MATCH,"[1.0, 0.925, 1.0, 1.0]",Student does not meet the required threshold for: machine_learning.
+S018,J008,0.9973,99.73,4,5,False,NO_MATCH,"[1.0, 0.9867, 1.0, 1.0, 1.0]",Student does not meet the required threshold for: machine_learning.
+S018,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S018,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S018,J011,0.9767,97.67,3,4,False,NO_MATCH,"[1.0, 1.0, 0.9067, 1.0]",Student does not meet the required threshold for: cloud.
+S018,J012,0.9429,94.29,3,5,False,NO_MATCH,"[0.9143, 0.8, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S018,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S018,J014,0.9717,97.17,2,4,False,NO_MATCH,"[1.0, 0.9, 0.9867, 1.0]","Student does not meet the required threshold for: nlp, machine_learning."
+S018,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S018,J016,0.9167,91.67,2,3,False,NO_MATCH,"[0.75, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S018,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S018,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S018,J019,0.8333,83.33,1,3,False,NO_MATCH,"[0.8, 0.7, 1.0]","Student does not meet the required threshold for: javascript, react."
+S018,J020,0.9916,99.16,3,5,False,NO_MATCH,"[1.0, 0.9867, 1.0, 0.9714, 1.0]","Student does not meet the required threshold for: machine_learning, cloud."
+S019,J001,0.9083,90.83,2,4,False,NO_MATCH,"[0.9, 1.0, 0.7333, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S019,J002,0.9393,93.93,2,4,False,NO_MATCH,"[1.0, 0.9571, 0.8, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S019,J003,0.8314,83.14,1,4,False,NO_MATCH,"[0.9, 0.7857, 0.64, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S019,J004,0.8594,85.94,2,5,False,NO_MATCH,"[0.84, 0.6571, 1.0, 0.8, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S019,J005,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S019,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S019,J007,0.833,83.3,1,4,False,NO_MATCH,"[0.7875, 0.6875, 0.8571, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S019,J008,0.7828,78.28,1,5,False,NO_MATCH,"[0.7875, 0.7333, 0.6857, 0.7077, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S019,J009,0.8758,87.58,0,4,False,NO_MATCH,"[0.9, 0.9571, 0.8462, 0.8]","Student does not meet the required threshold for: python, sql, machine_learning, data_analysis."
+S019,J010,0.875,87.5,2,4,False,NO_MATCH,"[0.9, 0.6, 1.0, 1.0]","Student does not meet the required threshold for: python, django."
+S019,J011,0.8524,85.24,0,4,False,NO_MATCH,"[0.9, 0.8933, 0.6933, 0.9231]","Student does not meet the required threshold for: python, sql, cloud, data_analysis."
+S019,J012,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S019,J013,0.8811,88.11,1,3,False,NO_MATCH,"[0.8933, 0.75, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S019,J014,0.7741,77.41,0,4,False,NO_MATCH,"[0.84, 0.6, 0.7333, 0.9231]","Student does not meet the required threshold for: python, nlp, machine_learning, data_analysis."
+S019,J015,0.8633,86.33,2,4,False,NO_MATCH,"[0.84, 0.6133, 1.0, 1.0]","Student does not meet the required threshold for: python, fastapi."
+S019,J016,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S019,J017,0.8881,88.81,1,4,False,NO_MATCH,"[0.9, 0.7857, 0.8667, 1.0]","Student does not meet the required threshold for: python, machine_learning, cloud."
+S019,J018,0.8714,87.14,1,4,False,NO_MATCH,"[0.9, 0.7857, 0.8, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S019,J019,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S019,J020,0.7842,78.42,1,5,False,NO_MATCH,"[0.7875, 0.7333, 0.6571, 0.7429, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S020,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S020,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S020,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S020,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S020,J005,0.8705,87.05,1,3,False,NO_MATCH,"[0.84, 0.7714, 1.0]","Student does not meet the required threshold for: javascript, react."
+S020,J006,0.92,92.0,2,3,False,NO_MATCH,"[0.76, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S020,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S020,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S020,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S020,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S020,J011,0.9933,99.33,3,4,False,NO_MATCH,"[1.0, 1.0, 0.9733, 1.0]",Student does not meet the required threshold for: cloud.
+S020,J012,0.9343,93.43,3,5,False,NO_MATCH,"[0.9, 0.7714, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S020,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S020,J014,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S020,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S020,J016,0.9042,90.42,2,3,False,NO_MATCH,"[0.7125, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S020,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S020,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S020,J019,0.8208,82.08,1,3,False,NO_MATCH,"[0.7875, 0.675, 1.0]","Student does not meet the required threshold for: javascript, react."
+S020,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S021,J001,0.9767,97.67,3,4,False,NO_MATCH,"[1.0, 1.0, 0.9067, 1.0]",Student does not meet the required threshold for: machine_learning.
+S021,J002,0.99,99.0,3,4,False,NO_MATCH,"[1.0, 1.0, 0.96, 1.0]",Student does not meet the required threshold for: data_analysis.
+S021,J003,0.9462,94.62,2,4,False,NO_MATCH,"[1.0, 0.9714, 0.8133, 1.0]","Student does not meet the required threshold for: machine_learning, nlp."
+S021,J004,0.98,98.0,2,5,False,NO_MATCH,"[0.9867, 0.9286, 1.0, 0.9846, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S021,J005,0.9863,98.63,1,3,False,NO_MATCH,"[0.9733, 0.9857, 1.0]","Student does not meet the required threshold for: javascript, react."
+S021,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S021,J007,0.9437,94.38,2,4,False,NO_MATCH,"[0.925, 0.85, 1.0, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S021,J008,0.9406,94.06,2,5,False,NO_MATCH,"[0.925, 0.9067, 0.8714, 1.0, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S021,J009,0.99,99.0,3,4,False,NO_MATCH,"[1.0, 1.0, 1.0, 0.96]",Student does not meet the required threshold for: data_analysis.
+S021,J010,0.9714,97.14,3,4,False,NO_MATCH,"[1.0, 0.8857, 1.0, 1.0]",Student does not meet the required threshold for: django.
+S021,J011,0.95,95.0,2,4,False,NO_MATCH,"[1.0, 0.9467, 0.8533, 1.0]","Student does not meet the required threshold for: sql, cloud."
+S021,J012,0.9971,99.71,4,5,False,NO_MATCH,"[1.0, 0.9857, 1.0, 1.0, 1.0]",Student does not meet the required threshold for: react.
+S021,J013,0.9489,94.89,1,3,False,NO_MATCH,"[0.9467, 0.9, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S021,J014,0.914,91.4,1,4,False,NO_MATCH,"[0.9867, 0.7625, 0.9067, 1.0]","Student does not meet the required threshold for: python, nlp, machine_learning."
+S021,J015,0.9634,96.34,2,4,False,NO_MATCH,"[0.9867, 0.8667, 1.0, 1.0]","Student does not meet the required threshold for: python, fastapi."
+S021,J016,0.9833,98.33,2,3,False,NO_MATCH,"[0.95, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S021,J017,0.9929,99.28,3,4,False,NO_MATCH,"[1.0, 0.9714, 1.0, 1.0]",Student does not meet the required threshold for: machine_learning.
+S021,J018,0.9829,98.28,2,4,False,NO_MATCH,"[1.0, 0.9714, 0.96, 1.0]","Student does not meet the required threshold for: machine_learning, data_analysis."
+S021,J019,0.925,92.5,1,3,False,NO_MATCH,"[0.9125, 0.8625, 1.0]","Student does not meet the required threshold for: javascript, react."
+S021,J020,0.9349,93.49,1,5,False,NO_MATCH,"[0.925, 0.9067, 0.9286, 0.9143, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S022,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S022,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S022,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S022,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S022,J005,0.9305,93.05,1,3,False,NO_MATCH,"[0.92, 0.8714, 1.0]","Student does not meet the required threshold for: javascript, react."
+S022,J006,0.9511,95.11,2,3,False,NO_MATCH,"[0.8533, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S022,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S022,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S022,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S022,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S022,J011,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S022,J012,0.9714,97.14,3,5,False,NO_MATCH,"[0.9857, 0.8714, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S022,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S022,J014,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S022,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S022,J016,0.9333,93.33,2,3,False,NO_MATCH,"[0.8, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S022,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S022,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S022,J019,0.875,87.5,1,3,False,NO_MATCH,"[0.8625, 0.7625, 1.0]","Student does not meet the required threshold for: javascript, react."
+S022,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S023,J001,0.9324,93.24,2,4,False,NO_MATCH,"[0.9429, 1.0, 0.7867, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S023,J002,0.9386,93.86,2,4,False,NO_MATCH,"[1.0, 0.9143, 0.84, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S023,J003,0.8665,86.65,1,4,False,NO_MATCH,"[0.9429, 0.8429, 0.68, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S023,J004,0.9028,90.28,2,5,False,NO_MATCH,"[0.88, 0.7571, 1.0, 0.8769, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S023,J005,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S023,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S023,J007,0.8618,86.18,0,4,False,NO_MATCH,"[0.825, 0.7375, 0.9, 0.9846]","Student does not meet the required threshold for: python, machine_learning, data_analysis, sql."
+S023,J008,0.8311,83.11,1,5,False,NO_MATCH,"[0.825, 0.7867, 0.7286, 0.8154, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S023,J009,0.9012,90.12,0,4,False,NO_MATCH,"[0.9429, 0.9143, 0.9077, 0.84]","Student does not meet the required threshold for: python, sql, machine_learning, data_analysis."
+S023,J010,0.9033,90.33,1,4,False,NO_MATCH,"[0.9429, 0.6857, 0.9846, 1.0]","Student does not meet the required threshold for: python, django, sql."
+S023,J011,0.8813,88.13,0,4,False,NO_MATCH,"[0.9429, 0.8533, 0.76, 0.9692]","Student does not meet the required threshold for: python, sql, cloud, data_analysis."
+S023,J012,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S023,J013,0.8803,88.03,1,3,False,NO_MATCH,"[0.8533, 0.7875, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S023,J014,0.8183,81.83,0,4,False,NO_MATCH,"[0.88, 0.6375, 0.7867, 0.9692]","Student does not meet the required threshold for: python, nlp, machine_learning, data_analysis."
+S023,J015,0.8928,89.28,1,4,False,NO_MATCH,"[0.88, 0.7067, 0.9846, 1.0]","Student does not meet the required threshold for: python, fastapi, sql."
+S023,J016,0.9949,99.49,2,3,False,NO_MATCH,"[1.0, 0.9846, 1.0]",Student does not meet the required threshold for: sql.
+S023,J017,0.934,93.4,1,4,False,NO_MATCH,"[0.9429, 0.8429, 0.95, 1.0]","Student does not meet the required threshold for: python, machine_learning, cloud."
+S023,J018,0.9026,90.26,0,4,False,NO_MATCH,"[0.9429, 0.8429, 0.84, 0.9846]","Student does not meet the required threshold for: python, machine_learning, data_analysis, sql."
+S023,J019,0.9708,97.08,1,3,False,NO_MATCH,"[0.9875, 0.925, 1.0]","Student does not meet the required threshold for: javascript, react."
+S023,J020,0.8366,83.66,1,5,False,NO_MATCH,"[0.825, 0.7867, 0.7571, 0.8143, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S024,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S024,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S024,J003,0.9967,99.67,3,4,False,NO_MATCH,"[1.0, 1.0, 0.9867, 1.0]",Student does not meet the required threshold for: nlp.
+S024,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S024,J005,0.8981,89.81,1,3,False,NO_MATCH,"[0.88, 0.8143, 1.0]","Student does not meet the required threshold for: javascript, react."
+S024,J006,0.9289,92.89,2,3,False,NO_MATCH,"[0.7867, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S024,J007,0.9906,99.06,3,4,False,NO_MATCH,"[1.0, 0.9625, 1.0, 1.0]",Student does not meet the required threshold for: machine_learning.
+S024,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S024,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S024,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S024,J011,0.98,98.0,3,4,False,NO_MATCH,"[1.0, 1.0, 0.92, 1.0]",Student does not meet the required threshold for: cloud.
+S024,J012,0.9514,95.14,3,5,False,NO_MATCH,"[0.9429, 0.8143, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S024,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S024,J014,0.9812,98.12,3,4,False,NO_MATCH,"[1.0, 0.925, 1.0, 1.0]",Student does not meet the required threshold for: nlp.
+S024,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S024,J016,0.9125,91.25,2,3,False,NO_MATCH,"[0.7375, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S024,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S024,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S024,J019,0.8458,84.58,1,3,False,NO_MATCH,"[0.825, 0.7125, 1.0]","Student does not meet the required threshold for: javascript, react."
+S024,J020,0.9971,99.71,4,5,False,NO_MATCH,"[1.0, 1.0, 1.0, 0.9857, 1.0]",Student does not meet the required threshold for: cloud.
+S025,J001,0.8527,85.27,1,4,False,NO_MATCH,"[0.8143, 0.9833, 0.6133, 1.0]","Student does not meet the required threshold for: python, sql, machine_learning."
+S025,J002,0.8782,87.82,1,4,False,NO_MATCH,"[0.95, 0.8429, 0.72, 1.0]","Student does not meet the required threshold for: python, sql, data_analysis."
+S025,J003,0.7445,74.45,1,4,False,NO_MATCH,"[0.8143, 0.6571, 0.5067, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S025,J004,0.8073,80.73,1,5,False,NO_MATCH,"[0.76, 0.5857, 0.9833, 0.7077, 1.0]","Student does not meet the required threshold for: python, fastapi, sql, cloud."
+S025,J005,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S025,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S025,J007,0.7416,74.16,0,4,False,NO_MATCH,"[0.7125, 0.575, 0.7714, 0.9077]","Student does not meet the required threshold for: python, machine_learning, data_analysis, sql."
+S025,J008,0.6999,69.99,1,5,False,NO_MATCH,"[0.7125, 0.6133, 0.5429, 0.6308, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S025,J009,0.7712,77.12,0,4,False,NO_MATCH,"[0.8143, 0.8429, 0.7077, 0.72]","Student does not meet the required threshold for: python, sql, machine_learning, data_analysis."
+S025,J010,0.8126,81.27,1,4,False,NO_MATCH,"[0.8143, 0.5286, 0.9077, 1.0]","Student does not meet the required threshold for: python, django, sql."
+S025,J011,0.7613,76.13,0,4,False,NO_MATCH,"[0.8143, 0.7867, 0.6133, 0.8308]","Student does not meet the required threshold for: python, sql, cloud, data_analysis."
+S025,J012,0.9867,98.67,3,5,False,NO_MATCH,"[1.0, 1.0, 0.95, 0.9833, 1.0]","Student does not meet the required threshold for: python, sql."
+S025,J013,0.8206,82.06,1,3,False,NO_MATCH,"[0.7867, 0.675, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S025,J014,0.6698,66.98,0,4,False,NO_MATCH,"[0.76, 0.475, 0.6133, 0.8308]","Student does not meet the required threshold for: python, nlp, machine_learning, data_analysis."
+S025,J015,0.7997,79.97,0,4,False,NO_MATCH,"[0.76, 0.5467, 0.9077, 0.9846]","Student does not meet the required threshold for: python, fastapi, sql, git."
+S025,J016,0.9641,96.41,1,3,False,NO_MATCH,"[1.0, 0.9077, 0.9846]","Student does not meet the required threshold for: sql, git."
+S025,J017,0.8095,80.95,1,4,False,NO_MATCH,"[0.8143, 0.6571, 0.7667, 1.0]","Student does not meet the required threshold for: python, machine_learning, cloud."
+S025,J018,0.7748,77.48,0,4,False,NO_MATCH,"[0.8143, 0.6571, 0.72, 0.9077]","Student does not meet the required threshold for: python, machine_learning, data_analysis, sql."
+S025,J019,0.9875,98.75,2,3,False,NO_MATCH,"[1.0, 0.9625, 1.0]",Student does not meet the required threshold for: react.
+S025,J020,0.7106,71.06,0,5,False,NO_MATCH,"[0.7125, 0.6133, 0.5857, 0.6571, 0.9846]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud, git."
+S026,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S026,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S026,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S026,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S026,J005,0.9533,95.33,1,3,False,NO_MATCH,"[0.96, 0.9, 1.0]","Student does not meet the required threshold for: javascript, react."
+S026,J006,0.9644,96.44,2,3,False,NO_MATCH,"[0.8933, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S026,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S026,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S026,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S026,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S026,J011,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S026,J012,0.98,98.0,4,5,False,NO_MATCH,"[1.0, 0.9, 1.0, 1.0, 1.0]",Student does not meet the required threshold for: react.
+S026,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S026,J014,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S026,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S026,J016,0.9458,94.58,2,3,False,NO_MATCH,"[0.8375, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S026,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S026,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S026,J019,0.8958,89.58,1,3,False,NO_MATCH,"[0.9, 0.7875, 1.0]","Student does not meet the required threshold for: javascript, react."
+S026,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S027,J001,0.9633,96.33,3,4,False,NO_MATCH,"[1.0, 1.0, 0.8533, 1.0]",Student does not meet the required threshold for: machine_learning.
+S027,J002,0.9731,97.31,2,4,False,NO_MATCH,"[1.0, 0.9857, 0.9067, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S027,J003,0.9153,91.53,2,4,False,NO_MATCH,"[1.0, 0.9143, 0.7467, 1.0]","Student does not meet the required threshold for: machine_learning, nlp."
+S027,J004,0.9399,93.99,2,5,False,NO_MATCH,"[0.9467, 0.8143, 1.0, 0.9385, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S027,J005,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S027,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S027,J007,0.9147,91.47,1,4,False,NO_MATCH,"[0.8875, 0.8, 0.9714, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S027,J008,0.8835,88.35,1,5,False,NO_MATCH,"[0.8875, 0.8533, 0.8, 0.8769, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S027,J009,0.9692,96.92,1,4,False,NO_MATCH,"[1.0, 0.9857, 0.9846, 0.9067]","Student does not meet the required threshold for: sql, machine_learning, data_analysis."
+S027,J010,0.9428,94.28,3,4,False,NO_MATCH,"[1.0, 0.7714, 1.0, 1.0]",Student does not meet the required threshold for: django.
+S027,J011,0.9333,93.33,2,4,False,NO_MATCH,"[1.0, 0.92, 0.8133, 1.0]","Student does not meet the required threshold for: sql, cloud."
+S027,J012,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S027,J013,0.9233,92.33,1,3,False,NO_MATCH,"[0.92, 0.85, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S027,J014,0.875,87.5,1,4,False,NO_MATCH,"[0.9467, 0.7, 0.8533, 1.0]","Student does not meet the required threshold for: python, nlp, machine_learning."
+S027,J015,0.9267,92.67,2,4,False,NO_MATCH,"[0.9467, 0.76, 1.0, 1.0]","Student does not meet the required threshold for: python, fastapi."
+S027,J016,0.9958,99.58,2,3,False,NO_MATCH,"[0.9875, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S027,J017,0.9786,97.86,3,4,False,NO_MATCH,"[1.0, 0.9143, 1.0, 1.0]",Student does not meet the required threshold for: machine_learning.
+S027,J018,0.9552,95.52,2,4,False,NO_MATCH,"[1.0, 0.9143, 0.9067, 1.0]","Student does not meet the required threshold for: machine_learning, data_analysis."
+S027,J019,0.9458,94.58,1,3,False,NO_MATCH,"[0.95, 0.8875, 1.0]","Student does not meet the required threshold for: javascript, react."
+S027,J020,0.8853,88.53,1,5,False,NO_MATCH,"[0.8875, 0.8533, 0.8143, 0.8714, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S028,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S028,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S028,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S028,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S028,J005,0.9121,91.21,1,3,False,NO_MATCH,"[0.8933, 0.8429, 1.0]","Student does not meet the required threshold for: javascript, react."
+S028,J006,0.9378,93.78,2,3,False,NO_MATCH,"[0.8133, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S028,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S028,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S028,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S028,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S028,J011,0.9867,98.67,3,4,False,NO_MATCH,"[1.0, 1.0, 0.9467, 1.0]",Student does not meet the required threshold for: cloud.
+S028,J012,0.96,96.0,3,5,False,NO_MATCH,"[0.9571, 0.8429, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S028,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S028,J014,0.9938,99.38,3,4,False,NO_MATCH,"[1.0, 0.975, 1.0, 1.0]",Student does not meet the required threshold for: nlp.
+S028,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S028,J016,0.9208,92.08,2,3,False,NO_MATCH,"[0.7625, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S028,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S028,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S028,J019,0.8583,85.83,1,3,False,NO_MATCH,"[0.8375, 0.7375, 1.0]","Student does not meet the required threshold for: javascript, react."
+S028,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S029,J001,0.8947,89.47,2,4,False,NO_MATCH,"[0.8857, 1.0, 0.6933, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S029,J002,0.929,92.9,2,4,False,NO_MATCH,"[1.0, 0.9429, 0.7733, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S029,J003,0.8038,80.38,1,4,False,NO_MATCH,"[0.8857, 0.7429, 0.5867, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S029,J004,0.8418,84.18,2,5,False,NO_MATCH,"[0.8267, 0.6286, 1.0, 0.7538, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S029,J005,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S029,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S029,J007,0.8134,81.34,1,4,False,NO_MATCH,"[0.775, 0.65, 0.8286, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S029,J008,0.7548,75.48,1,5,False,NO_MATCH,"[0.775, 0.6933, 0.6286, 0.6769, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S029,J009,0.8505,85.05,0,4,False,NO_MATCH,"[0.8857, 0.9429, 0.8, 0.7733]","Student does not meet the required threshold for: python, sql, machine_learning, data_analysis."
+S029,J010,0.8607,86.07,2,4,False,NO_MATCH,"[0.8857, 0.5571, 1.0, 1.0]","Student does not meet the required threshold for: python, django."
+S029,J011,0.8278,82.78,0,4,False,NO_MATCH,"[0.8857, 0.88, 0.6533, 0.8923]","Student does not meet the required threshold for: python, sql, cloud, data_analysis."
+S029,J012,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S029,J013,0.8683,86.83,1,3,False,NO_MATCH,"[0.88, 0.725, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S029,J014,0.7406,74.06,0,4,False,NO_MATCH,"[0.8267, 0.55, 0.6933, 0.8923]","Student does not meet the required threshold for: python, nlp, machine_learning, data_analysis."
+S029,J015,0.8534,85.34,2,4,False,NO_MATCH,"[0.8267, 0.5867, 1.0, 1.0]","Student does not meet the required threshold for: python, fastapi."
+S029,J016,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S029,J017,0.8613,86.13,1,4,False,NO_MATCH,"[0.8857, 0.7429, 0.8167, 1.0]","Student does not meet the required threshold for: python, machine_learning, cloud."
+S029,J018,0.8505,85.05,1,4,False,NO_MATCH,"[0.8857, 0.7429, 0.7733, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S029,J019,0.9958,99.58,2,3,False,NO_MATCH,"[1.0, 0.9875, 1.0]",Student does not meet the required threshold for: react.
+S029,J020,0.7594,75.94,1,5,False,NO_MATCH,"[0.775, 0.6933, 0.6286, 0.7, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S030,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S030,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S030,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S030,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S030,J005,0.9441,94.41,1,3,False,NO_MATCH,"[0.9467, 0.8857, 1.0]","Student does not meet the required threshold for: javascript, react."
+S030,J006,0.9467,94.67,2,3,False,NO_MATCH,"[0.84, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S030,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S030,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S030,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S030,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S030,J011,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S030,J012,0.9771,97.71,4,5,False,NO_MATCH,"[1.0, 0.8857, 1.0, 1.0, 1.0]",Student does not meet the required threshold for: react.
+S030,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S030,J014,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S030,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S030,J016,0.9292,92.92,2,3,False,NO_MATCH,"[0.7875, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S030,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S030,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S030,J019,0.8875,88.75,1,3,False,NO_MATCH,"[0.8875, 0.775, 1.0]","Student does not meet the required threshold for: javascript, react."
+S030,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S031,J001,0.9497,94.97,2,4,False,NO_MATCH,"[0.9857, 1.0, 0.8133, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S031,J002,0.97,97.0,3,4,False,NO_MATCH,"[1.0, 1.0, 0.88, 1.0]",Student does not meet the required threshold for: data_analysis.
+S031,J003,0.8943,89.43,1,4,False,NO_MATCH,"[0.9857, 0.8714, 0.72, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S031,J004,0.9227,92.27,2,5,False,NO_MATCH,"[0.92, 0.7857, 1.0, 0.9077, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S031,J005,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S031,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S031,J007,0.892,89.2,1,4,False,NO_MATCH,"[0.8625, 0.7625, 0.9429, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S031,J008,0.8587,85.87,1,5,False,NO_MATCH,"[0.8625, 0.8133, 0.7714, 0.8462, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S031,J009,0.951,95.1,1,4,False,NO_MATCH,"[0.9857, 1.0, 0.9385, 0.88]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S031,J010,0.9286,92.86,2,4,False,NO_MATCH,"[0.9857, 0.7286, 1.0, 1.0]","Student does not meet the required threshold for: python, django."
+S031,J011,0.9331,93.31,1,4,False,NO_MATCH,"[0.9857, 0.96, 0.7867, 1.0]","Student does not meet the required threshold for: python, sql, cloud."
+S031,J012,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S031,J013,0.9283,92.83,1,3,False,NO_MATCH,"[0.96, 0.825, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S031,J014,0.8521,85.21,1,4,False,NO_MATCH,"[0.92, 0.675, 0.8133, 1.0]","Student does not meet the required threshold for: python, nlp, machine_learning."
+S031,J015,0.9133,91.33,2,4,False,NO_MATCH,"[0.92, 0.7333, 1.0, 1.0]","Student does not meet the required threshold for: python, fastapi."
+S031,J016,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S031,J017,0.9601,96.01,1,4,False,NO_MATCH,"[0.9857, 0.8714, 0.9833, 1.0]","Student does not meet the required threshold for: python, machine_learning, cloud."
+S031,J018,0.9343,93.43,1,4,False,NO_MATCH,"[0.9857, 0.8714, 0.88, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S031,J019,0.9583,95.83,1,3,False,NO_MATCH,"[0.9625, 0.9125, 1.0]","Student does not meet the required threshold for: javascript, react."
+S031,J020,0.8609,86.09,1,5,False,NO_MATCH,"[0.8625, 0.8133, 0.7857, 0.8429, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S032,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S032,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S032,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S032,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S032,J005,0.9673,96.73,1,3,False,NO_MATCH,"[0.9733, 0.9286, 1.0]","Student does not meet the required threshold for: javascript, react."
+S032,J006,0.9689,96.89,2,3,False,NO_MATCH,"[0.9067, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S032,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S032,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S032,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S032,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S032,J011,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S032,J012,0.9857,98.57,4,5,False,NO_MATCH,"[1.0, 0.9286, 1.0, 1.0, 1.0]",Student does not meet the required threshold for: react.
+S032,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S032,J014,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S032,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S032,J016,0.95,95.0,2,3,False,NO_MATCH,"[0.85, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S032,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S032,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S032,J019,0.9083,90.83,1,3,False,NO_MATCH,"[0.9125, 0.8125, 1.0]","Student does not meet the required threshold for: javascript, react."
+S032,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S033,J001,0.9733,97.33,3,4,False,NO_MATCH,"[1.0, 1.0, 0.8933, 1.0]",Student does not meet the required threshold for: machine_learning.
+S033,J002,0.9867,98.67,3,4,False,NO_MATCH,"[1.0, 1.0, 0.9467, 1.0]",Student does not meet the required threshold for: data_analysis.
+S033,J003,0.9393,93.93,2,4,False,NO_MATCH,"[1.0, 0.9571, 0.8, 1.0]","Student does not meet the required threshold for: machine_learning, nlp."
+S033,J004,0.9654,96.54,2,5,False,NO_MATCH,"[0.9733, 0.9, 1.0, 0.9538, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S033,J005,0.9905,99.05,2,3,False,NO_MATCH,"[1.0, 0.9714, 1.0]",Student does not meet the required threshold for: react.
+S033,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S033,J007,0.9375,93.75,2,4,False,NO_MATCH,"[0.9125, 0.8375, 1.0, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S033,J008,0.9264,92.64,1,5,False,NO_MATCH,"[0.9125, 0.8933, 0.8571, 0.9692, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S033,J009,0.9867,98.67,3,4,False,NO_MATCH,"[1.0, 1.0, 1.0, 0.9467]",Student does not meet the required threshold for: data_analysis.
+S033,J010,0.9607,96.07,3,4,False,NO_MATCH,"[1.0, 0.8429, 1.0, 1.0]",Student does not meet the required threshold for: django.
+S033,J011,0.94,94.0,2,4,False,NO_MATCH,"[1.0, 0.9333, 0.8267, 1.0]","Student does not meet the required threshold for: sql, cloud."
+S033,J012,0.9943,99.43,4,5,False,NO_MATCH,"[1.0, 0.9714, 1.0, 1.0, 1.0]",Student does not meet the required threshold for: react.
+S033,J013,0.9403,94.03,1,3,False,NO_MATCH,"[0.9333, 0.8875, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S033,J014,0.9042,90.42,1,4,False,NO_MATCH,"[0.9733, 0.75, 0.8933, 1.0]","Student does not meet the required threshold for: python, nlp, machine_learning."
+S033,J015,0.9533,95.33,2,4,False,NO_MATCH,"[0.9733, 0.84, 1.0, 1.0]","Student does not meet the required threshold for: python, fastapi."
+S033,J016,0.9875,98.75,2,3,False,NO_MATCH,"[0.9625, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S033,J017,0.9893,98.93,3,4,False,NO_MATCH,"[1.0, 0.9571, 1.0, 1.0]",Student does not meet the required threshold for: machine_learning.
+S033,J018,0.9759,97.59,2,4,False,NO_MATCH,"[1.0, 0.9571, 0.9467, 1.0]","Student does not meet the required threshold for: machine_learning, data_analysis."
+S033,J019,0.9292,92.92,1,3,False,NO_MATCH,"[0.9375, 0.85, 1.0]","Student does not meet the required threshold for: javascript, react."
+S033,J020,0.9183,91.83,1,5,False,NO_MATCH,"[0.9125, 0.8933, 0.9, 0.8857, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S034,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S034,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S034,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S034,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S034,J005,0.8701,87.01,1,3,False,NO_MATCH,"[0.8533, 0.7571, 1.0]","Student does not meet the required threshold for: javascript, react."
+S034,J006,0.9156,91.56,2,3,False,NO_MATCH,"[0.7467, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S034,J007,0.9969,99.69,3,4,False,NO_MATCH,"[1.0, 0.9875, 1.0, 1.0]",Student does not meet the required threshold for: machine_learning.
+S034,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S034,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S034,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S034,J011,0.9833,98.33,3,4,False,NO_MATCH,"[1.0, 1.0, 0.9333, 1.0]",Student does not meet the required threshold for: cloud.
+S034,J012,0.9343,93.43,3,5,False,NO_MATCH,"[0.9143, 0.7571, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S034,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S034,J014,0.9875,98.75,3,4,False,NO_MATCH,"[1.0, 0.95, 1.0, 1.0]",Student does not meet the required threshold for: nlp.
+S034,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S034,J016,0.9,90.0,2,3,False,NO_MATCH,"[0.7, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S034,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S034,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S034,J019,0.8208,82.08,1,3,False,NO_MATCH,"[0.8, 0.6625, 1.0]","Student does not meet the required threshold for: javascript, react."
+S034,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S035,J001,0.874,87.41,2,4,False,NO_MATCH,"[0.8429, 1.0, 0.6533, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S035,J002,0.9003,90.03,1,4,False,NO_MATCH,"[0.9833, 0.8714, 0.7467, 1.0]","Student does not meet the required threshold for: python, sql, data_analysis."
+S035,J003,0.7724,77.24,1,4,False,NO_MATCH,"[0.8429, 0.7, 0.5467, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S035,J004,0.8162,81.62,2,5,False,NO_MATCH,"[0.7867, 0.5714, 1.0, 0.7231, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S035,J005,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S035,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S035,J007,0.7721,77.21,0,4,False,NO_MATCH,"[0.7375, 0.6125, 0.8, 0.9385]","Student does not meet the required threshold for: python, machine_learning, data_analysis, sql."
+S035,J008,0.7184,71.84,1,5,False,NO_MATCH,"[0.7375, 0.6533, 0.5857, 0.6154, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S035,J009,0.8037,80.37,0,4,False,NO_MATCH,"[0.8429, 0.8714, 0.7538, 0.7467]","Student does not meet the required threshold for: python, sql, machine_learning, data_analysis."
+S035,J010,0.8239,82.39,1,4,False,NO_MATCH,"[0.8429, 0.5143, 0.9385, 1.0]","Student does not meet the required threshold for: python, django, sql."
+S035,J011,0.7861,78.61,0,4,False,NO_MATCH,"[0.8429, 0.8133, 0.6267, 0.8615]","Student does not meet the required threshold for: python, sql, cloud, data_analysis."
+S035,J012,0.9967,99.67,4,5,False,NO_MATCH,"[1.0, 1.0, 0.9833, 1.0, 1.0]",Student does not meet the required threshold for: python.
+S035,J013,0.8378,83.78,1,3,False,NO_MATCH,"[0.8133, 0.7, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S035,J014,0.7035,70.35,0,4,False,NO_MATCH,"[0.7867, 0.5125, 0.6533, 0.8615]","Student does not meet the required threshold for: python, nlp, machine_learning, data_analysis."
+S035,J015,0.8146,81.46,1,4,False,NO_MATCH,"[0.7867, 0.5333, 0.9385, 1.0]","Student does not meet the required threshold for: python, fastapi, sql."
+S035,J016,0.9795,97.95,2,3,False,NO_MATCH,"[1.0, 0.9385, 1.0]",Student does not meet the required threshold for: sql.
+S035,J017,0.8316,83.16,1,4,False,NO_MATCH,"[0.8429, 0.7, 0.7833, 1.0]","Student does not meet the required threshold for: python, machine_learning, cloud."
+S035,J018,0.807,80.7,0,4,False,NO_MATCH,"[0.8429, 0.7, 0.7467, 0.9385]","Student does not meet the required threshold for: python, machine_learning, data_analysis, sql."
+S035,J019,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S035,J020,0.7267,72.67,1,5,False,NO_MATCH,"[0.7375, 0.6533, 0.5714, 0.6714, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S036,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S036,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S036,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S036,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S036,J005,0.9118,91.18,1,3,False,NO_MATCH,"[0.9067, 0.8286, 1.0]","Student does not meet the required threshold for: javascript, react."
+S036,J006,0.9333,93.33,2,3,False,NO_MATCH,"[0.8, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S036,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S036,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S036,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S036,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S036,J011,0.9967,99.67,3,4,False,NO_MATCH,"[1.0, 1.0, 0.9867, 1.0]",Student does not meet the required threshold for: cloud.
+S036,J012,0.96,96.0,3,5,False,NO_MATCH,"[0.9714, 0.8286, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S036,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S036,J014,0.9969,99.69,3,4,False,NO_MATCH,"[1.0, 0.9875, 1.0, 1.0]",Student does not meet the required threshold for: nlp.
+S036,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S036,J016,0.9167,91.67,2,3,False,NO_MATCH,"[0.75, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S036,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S036,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S036,J019,0.8583,85.83,1,3,False,NO_MATCH,"[0.85, 0.725, 1.0]","Student does not meet the required threshold for: javascript, react."
+S036,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S037,J001,0.9293,92.93,2,4,False,NO_MATCH,"[0.9571, 1.0, 0.76, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S037,J002,0.9531,95.31,2,4,False,NO_MATCH,"[1.0, 0.9857, 0.8267, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S037,J003,0.8595,85.95,1,4,False,NO_MATCH,"[0.9571, 0.8143, 0.6667, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S037,J004,0.8848,88.48,2,5,False,NO_MATCH,"[0.8933, 0.7, 1.0, 0.8308, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S037,J005,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S037,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S037,J007,0.8589,85.89,1,4,False,NO_MATCH,"[0.8375, 0.7125, 0.8857, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S037,J008,0.8131,81.31,1,5,False,NO_MATCH,"[0.8375, 0.76, 0.7143, 0.7538, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S037,J009,0.9116,91.16,0,4,False,NO_MATCH,"[0.9571, 0.9857, 0.8769, 0.8267]","Student does not meet the required threshold for: python, sql, machine_learning, data_analysis."
+S037,J010,0.9035,90.35,2,4,False,NO_MATCH,"[0.9571, 0.6571, 1.0, 1.0]","Student does not meet the required threshold for: python, django."
+S037,J011,0.8877,88.77,0,4,False,NO_MATCH,"[0.9571, 0.92, 0.72, 0.9538]","Student does not meet the required threshold for: python, sql, cloud, data_analysis."
+S037,J012,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S037,J013,0.8983,89.83,1,3,False,NO_MATCH,"[0.92, 0.775, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S037,J014,0.808,80.8,0,4,False,NO_MATCH,"[0.8933, 0.625, 0.76, 0.9538]","Student does not meet the required threshold for: python, nlp, machine_learning, data_analysis."
+S037,J015,0.8866,88.66,2,4,False,NO_MATCH,"[0.8933, 0.6533, 1.0, 1.0]","Student does not meet the required threshold for: python, fastapi."
+S037,J016,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S037,J017,0.9178,91.78,1,4,False,NO_MATCH,"[0.9571, 0.8143, 0.9, 1.0]","Student does not meet the required threshold for: python, machine_learning, cloud."
+S037,J018,0.8995,89.95,1,4,False,NO_MATCH,"[0.9571, 0.8143, 0.8267, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S037,J019,0.9833,98.33,2,3,False,NO_MATCH,"[1.0, 0.95, 1.0]",Student does not meet the required threshold for: react.
+S037,J020,0.8138,81.38,1,5,False,NO_MATCH,"[0.8375, 0.76, 0.7, 0.7714, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S038,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S038,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S038,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S038,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S038,J005,0.9492,94.92,1,3,False,NO_MATCH,"[0.9333, 0.9143, 1.0]","Student does not meet the required threshold for: javascript, react."
+S038,J006,0.9556,95.56,2,3,False,NO_MATCH,"[0.8667, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S038,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S038,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S038,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S038,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S038,J011,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S038,J012,0.9829,98.29,4,5,False,NO_MATCH,"[1.0, 0.9143, 1.0, 1.0, 1.0]",Student does not meet the required threshold for: react.
+S038,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S038,J014,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S038,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S038,J016,0.9375,93.75,2,3,False,NO_MATCH,"[0.8125, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S038,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S038,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S038,J019,0.8917,89.17,1,3,False,NO_MATCH,"[0.875, 0.8, 1.0]","Student does not meet the required threshold for: javascript, react."
+S038,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S039,J001,0.9086,90.86,2,4,False,NO_MATCH,"[0.9143, 1.0, 0.72, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S039,J002,0.9217,92.17,2,4,False,NO_MATCH,"[1.0, 0.9, 0.7867, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S039,J003,0.8281,82.81,1,4,False,NO_MATCH,"[0.9143, 0.7714, 0.6267, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S039,J004,0.8504,85.04,2,5,False,NO_MATCH,"[0.8533, 0.6143, 1.0, 0.7846, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S039,J005,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S039,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S039,J007,0.8218,82.18,0,4,False,NO_MATCH,"[0.8, 0.675, 0.8429, 0.9692]","Student does not meet the required threshold for: python, machine_learning, data_analysis, sql."
+S039,J008,0.7706,77.06,1,5,False,NO_MATCH,"[0.8, 0.72, 0.6714, 0.6615, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S039,J009,0.8579,85.8,0,4,False,NO_MATCH,"[0.9143, 0.9, 0.8308, 0.7867]","Student does not meet the required threshold for: python, sql, machine_learning, data_analysis."
+S039,J010,0.8566,85.66,1,4,False,NO_MATCH,"[0.9143, 0.5429, 0.9692, 1.0]","Student does not meet the required threshold for: python, django, sql."
+S039,J011,0.8355,83.55,0,4,False,NO_MATCH,"[0.9143, 0.84, 0.68, 0.9077]","Student does not meet the required threshold for: python, sql, cloud, data_analysis."
+S039,J012,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S039,J013,0.8592,85.92,1,3,False,NO_MATCH,"[0.84, 0.7375, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S039,J014,0.7671,76.71,0,4,False,NO_MATCH,"[0.8533, 0.5875, 0.72, 0.9077]","Student does not meet the required threshold for: python, nlp, machine_learning, data_analysis."
+S039,J015,0.8489,84.89,1,4,False,NO_MATCH,"[0.8533, 0.5733, 0.9692, 1.0]","Student does not meet the required threshold for: python, fastapi, sql."
+S039,J016,0.9897,98.97,2,3,False,NO_MATCH,"[1.0, 0.9692, 1.0]",Student does not meet the required threshold for: sql.
+S039,J017,0.8839,88.39,1,4,False,NO_MATCH,"[0.9143, 0.7714, 0.85, 1.0]","Student does not meet the required threshold for: python, machine_learning, cloud."
+S039,J018,0.8604,86.04,0,4,False,NO_MATCH,"[0.9143, 0.7714, 0.7867, 0.9692]","Student does not meet the required threshold for: python, machine_learning, data_analysis, sql."
+S039,J019,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S039,J020,0.7726,77.26,1,5,False,NO_MATCH,"[0.8, 0.72, 0.6143, 0.7286, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S040,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S040,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S040,J003,0.9867,98.67,3,4,False,NO_MATCH,"[1.0, 1.0, 0.9467, 1.0]",Student does not meet the required threshold for: nlp.
+S040,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S040,J005,0.8841,88.41,1,3,False,NO_MATCH,"[0.8667, 0.7857, 1.0]","Student does not meet the required threshold for: javascript, react."
+S040,J006,0.9244,92.44,2,3,False,NO_MATCH,"[0.7733, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S040,J007,0.9844,98.44,2,4,False,NO_MATCH,"[0.9875, 0.95, 1.0, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S040,J008,0.9975,99.75,4,5,False,NO_MATCH,"[0.9875, 1.0, 1.0, 1.0, 1.0]",Student does not meet the required threshold for: python.
+S040,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S040,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S040,J011,0.9733,97.33,3,4,False,NO_MATCH,"[1.0, 1.0, 0.8933, 1.0]",Student does not meet the required threshold for: cloud.
+S040,J012,0.9429,94.29,3,5,False,NO_MATCH,"[0.9286, 0.7857, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S040,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S040,J014,0.9719,97.19,3,4,False,NO_MATCH,"[1.0, 0.8875, 1.0, 1.0]",Student does not meet the required threshold for: nlp.
+S040,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S040,J016,0.9083,90.83,2,3,False,NO_MATCH,"[0.725, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S040,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S040,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S040,J019,0.8333,83.33,1,3,False,NO_MATCH,"[0.8125, 0.6875, 1.0]","Student does not meet the required threshold for: javascript, react."
+S040,J020,0.9889,98.89,3,5,False,NO_MATCH,"[0.9875, 1.0, 1.0, 0.9571, 1.0]","Student does not meet the required threshold for: python, cloud."
+S041,J001,0.98,98.0,3,4,False,NO_MATCH,"[1.0, 1.0, 0.92, 1.0]",Student does not meet the required threshold for: machine_learning.
+S041,J002,0.9967,99.67,3,4,False,NO_MATCH,"[1.0, 1.0, 0.9867, 1.0]",Student does not meet the required threshold for: data_analysis.
+S041,J003,0.9564,95.64,2,4,False,NO_MATCH,"[1.0, 0.9857, 0.84, 1.0]","Student does not meet the required threshold for: machine_learning, nlp."
+S041,J004,0.9943,99.43,4,5,False,NO_MATCH,"[1.0, 0.9714, 1.0, 1.0, 1.0]",Student does not meet the required threshold for: fastapi.
+S041,J005,0.9724,97.24,1,3,False,NO_MATCH,"[0.96, 0.9571, 1.0]","Student does not meet the required threshold for: javascript, react."
+S041,J006,0.9956,99.56,2,3,False,NO_MATCH,"[0.9867, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S041,J007,0.95,95.0,2,4,False,NO_MATCH,"[0.9375, 0.8625, 1.0, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S041,J008,0.9515,95.15,2,5,False,NO_MATCH,"[0.9375, 0.92, 0.9, 1.0, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S041,J009,0.9967,99.67,3,4,False,NO_MATCH,"[1.0, 1.0, 1.0, 0.9867]",Student does not meet the required threshold for: data_analysis.
+S041,J010,0.9786,97.86,3,4,False,NO_MATCH,"[1.0, 0.9143, 1.0, 1.0]",Student does not meet the required threshold for: django.
+S041,J011,0.96,96.0,2,4,False,NO_MATCH,"[1.0, 0.9733, 0.8667, 1.0]","Student does not meet the required threshold for: sql, cloud."
+S041,J012,0.9914,99.14,4,5,False,NO_MATCH,"[1.0, 0.9571, 1.0, 1.0, 1.0]",Student does not meet the required threshold for: react.
+S041,J013,0.9661,96.61,1,3,False,NO_MATCH,"[0.9733, 0.925, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S041,J014,0.9269,92.69,2,4,False,NO_MATCH,"[1.0, 0.7875, 0.92, 1.0]","Student does not meet the required threshold for: nlp, machine_learning."
+S041,J015,0.9767,97.67,3,4,False,NO_MATCH,"[1.0, 0.9067, 1.0, 1.0]",Student does not meet the required threshold for: fastapi.
+S041,J016,0.975,97.5,2,3,False,NO_MATCH,"[0.925, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S041,J017,0.9964,99.64,3,4,False,NO_MATCH,"[1.0, 0.9857, 1.0, 1.0]",Student does not meet the required threshold for: machine_learning.
+S041,J018,0.9931,99.31,2,4,False,NO_MATCH,"[1.0, 0.9857, 0.9867, 1.0]","Student does not meet the required threshold for: machine_learning, data_analysis."
+S041,J019,0.9125,91.25,1,3,False,NO_MATCH,"[0.9, 0.8375, 1.0]","Student does not meet the required threshold for: javascript, react."
+S041,J020,0.9515,95.15,1,5,False,NO_MATCH,"[0.9375, 0.92, 0.9714, 0.9286, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S042,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S042,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S042,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S042,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S042,J005,0.9489,94.89,1,3,False,NO_MATCH,"[0.9467, 0.9, 1.0]","Student does not meet the required threshold for: javascript, react."
+S042,J006,0.96,96.0,2,3,False,NO_MATCH,"[0.88, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S042,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S042,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S042,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S042,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S042,J011,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S042,J012,0.98,98.0,4,5,False,NO_MATCH,"[1.0, 0.9, 1.0, 1.0, 1.0]",Student does not meet the required threshold for: react.
+S042,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S042,J014,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S042,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S042,J016,0.9417,94.17,2,3,False,NO_MATCH,"[0.825, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S042,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S042,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S042,J019,0.8917,89.17,1,3,False,NO_MATCH,"[0.8875, 0.7875, 1.0]","Student does not meet the required threshold for: javascript, react."
+S042,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S043,J001,0.8945,89.45,2,4,False,NO_MATCH,"[0.8714, 1.0, 0.7067, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S043,J002,0.9255,92.55,2,4,False,NO_MATCH,"[1.0, 0.9286, 0.7733, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S043,J003,0.8104,81.04,1,4,False,NO_MATCH,"[0.8714, 0.7571, 0.6133, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S043,J004,0.8451,84.51,2,5,False,NO_MATCH,"[0.8133, 0.6429, 1.0, 0.7692, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S043,J005,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S043,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S043,J007,0.8134,81.34,1,4,False,NO_MATCH,"[0.7625, 0.6625, 0.8286, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S043,J008,0.7637,76.37,1,5,False,NO_MATCH,"[0.7625, 0.7067, 0.6571, 0.6923, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S043,J009,0.8472,84.72,0,4,False,NO_MATCH,"[0.8714, 0.9286, 0.8154, 0.7733]","Student does not meet the required threshold for: python, sql, machine_learning, data_analysis."
+S043,J010,0.8643,86.43,2,4,False,NO_MATCH,"[0.8714, 0.5857, 1.0, 1.0]","Student does not meet the required threshold for: python, django."
+S043,J011,0.8243,82.43,0,4,False,NO_MATCH,"[0.8714, 0.8667, 0.6667, 0.8923]","Student does not meet the required threshold for: python, sql, cloud, data_analysis."
+S043,J012,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S043,J013,0.8639,86.39,1,3,False,NO_MATCH,"[0.8667, 0.725, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S043,J014,0.7468,74.68,0,4,False,NO_MATCH,"[0.8133, 0.575, 0.7067, 0.8923]","Student does not meet the required threshold for: python, nlp, machine_learning, data_analysis."
+S043,J015,0.8533,85.33,2,4,False,NO_MATCH,"[0.8133, 0.6, 1.0, 1.0]","Student does not meet the required threshold for: python, fastapi."
+S043,J016,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S043,J017,0.8654,86.54,1,4,False,NO_MATCH,"[0.8714, 0.7571, 0.8333, 1.0]","Student does not meet the required threshold for: python, machine_learning, cloud."
+S043,J018,0.8504,85.04,1,4,False,NO_MATCH,"[0.8714, 0.7571, 0.7733, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S043,J019,0.9917,99.17,2,3,False,NO_MATCH,"[1.0, 0.975, 1.0]",Student does not meet the required threshold for: react.
+S043,J020,0.7653,76.53,1,5,False,NO_MATCH,"[0.7625, 0.7067, 0.6429, 0.7143, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S044,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S044,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S044,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S044,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S044,J005,0.8981,89.81,1,3,False,NO_MATCH,"[0.88, 0.8143, 1.0]","Student does not meet the required threshold for: javascript, react."
+S044,J006,0.9333,93.33,2,3,False,NO_MATCH,"[0.8, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S044,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S044,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S044,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S044,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S044,J011,0.99,99.0,3,4,False,NO_MATCH,"[1.0, 1.0, 0.96, 1.0]",Student does not meet the required threshold for: cloud.
+S044,J012,0.9514,95.14,3,5,False,NO_MATCH,"[0.9429, 0.8143, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S044,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S044,J014,0.9906,99.06,3,4,False,NO_MATCH,"[1.0, 0.9625, 1.0, 1.0]",Student does not meet the required threshold for: nlp.
+S044,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S044,J016,0.9167,91.67,2,3,False,NO_MATCH,"[0.75, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S044,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S044,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S044,J019,0.8458,84.58,1,3,False,NO_MATCH,"[0.825, 0.7125, 1.0]","Student does not meet the required threshold for: javascript, react."
+S044,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S045,J001,0.8384,83.84,1,4,False,NO_MATCH,"[0.8, 0.9667, 0.5867, 1.0]","Student does not meet the required threshold for: python, sql, machine_learning."
+S045,J002,0.8638,86.38,1,4,False,NO_MATCH,"[0.9333, 0.8286, 0.6933, 1.0]","Student does not meet the required threshold for: python, sql, data_analysis."
+S045,J003,0.7271,72.72,1,4,False,NO_MATCH,"[0.8, 0.6286, 0.48, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S045,J004,0.7864,78.64,1,5,False,NO_MATCH,"[0.7467, 0.5571, 0.9667, 0.6615, 1.0]","Student does not meet the required threshold for: python, fastapi, sql, cloud."
+S045,J005,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S045,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S045,J007,0.7213,72.13,0,4,False,NO_MATCH,"[0.7, 0.55, 0.7429, 0.8923]","Student does not meet the required threshold for: python, machine_learning, data_analysis, sql."
+S045,J008,0.6802,68.02,1,5,False,NO_MATCH,"[0.7, 0.5867, 0.5143, 0.6, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S045,J009,0.7497,74.97,0,4,False,NO_MATCH,"[0.8, 0.8286, 0.6769, 0.6933]","Student does not meet the required threshold for: python, sql, machine_learning, data_analysis."
+S045,J010,0.7945,79.45,1,4,False,NO_MATCH,"[0.8, 0.4857, 0.8923, 1.0]","Student does not meet the required threshold for: python, django, sql."
+S045,J011,0.7367,73.67,0,4,False,NO_MATCH,"[0.8, 0.7733, 0.5733, 0.8]","Student does not meet the required threshold for: python, sql, cloud, data_analysis."
+S045,J012,0.98,98.0,3,5,False,NO_MATCH,"[1.0, 1.0, 0.9333, 0.9667, 1.0]","Student does not meet the required threshold for: python, sql."
+S045,J013,0.8078,80.78,1,3,False,NO_MATCH,"[0.7733, 0.65, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S045,J014,0.6459,64.59,0,4,False,NO_MATCH,"[0.7467, 0.45, 0.5867, 0.8]","Student does not meet the required threshold for: python, nlp, machine_learning, data_analysis."
+S045,J015,0.7821,78.2,0,4,False,NO_MATCH,"[0.7467, 0.52, 0.8923, 0.9692]","Student does not meet the required threshold for: python, fastapi, sql, git."
+S045,J016,0.9538,95.38,1,3,False,NO_MATCH,"[1.0, 0.8923, 0.9692]","Student does not meet the required threshold for: sql, git."
+S045,J017,0.7863,78.63,1,4,False,NO_MATCH,"[0.8, 0.6286, 0.7167, 1.0]","Student does not meet the required threshold for: python, machine_learning, cloud."
+S045,J018,0.7536,75.36,0,4,False,NO_MATCH,"[0.8, 0.6286, 0.6933, 0.8923]","Student does not meet the required threshold for: python, machine_learning, data_analysis, sql."
+S045,J019,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S045,J020,0.6855,68.55,0,5,False,NO_MATCH,"[0.7, 0.5867, 0.5571, 0.6143, 0.9692]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud, git."
+S046,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S046,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S046,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S046,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S046,J005,0.9257,92.57,1,3,False,NO_MATCH,"[0.92, 0.8571, 1.0]","Student does not meet the required threshold for: javascript, react."
+S046,J006,0.9422,94.22,2,3,False,NO_MATCH,"[0.8267, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S046,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S046,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S046,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S046,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S046,J011,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S046,J012,0.9686,96.86,3,5,False,NO_MATCH,"[0.9857, 0.8571, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S046,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S046,J014,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S046,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S046,J016,0.925,92.5,2,3,False,NO_MATCH,"[0.775, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S046,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S046,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S046,J019,0.8708,87.08,1,3,False,NO_MATCH,"[0.8625, 0.75, 1.0]","Student does not meet the required threshold for: javascript, react."
+S046,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S047,J001,0.96,96.0,3,4,False,NO_MATCH,"[1.0, 1.0, 0.84, 1.0]",Student does not meet the required threshold for: machine_learning.
+S047,J002,0.9595,95.95,2,4,False,NO_MATCH,"[1.0, 0.9714, 0.8667, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S047,J003,0.9083,90.83,2,4,False,NO_MATCH,"[1.0, 0.9, 0.7333, 1.0]","Student does not meet the required threshold for: machine_learning, nlp."
+S047,J004,0.9251,92.51,2,5,False,NO_MATCH,"[0.9333, 0.8, 1.0, 0.8923, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S047,J005,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S047,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S047,J007,0.8978,89.78,1,4,False,NO_MATCH,"[0.875, 0.7875, 0.9286, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S047,J008,0.8724,87.24,1,5,False,NO_MATCH,"[0.875, 0.84, 0.7857, 0.8615, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S047,J009,0.9518,95.18,1,4,False,NO_MATCH,"[1.0, 0.9714, 0.9692, 0.8667]","Student does not meet the required threshold for: sql, machine_learning, data_analysis."
+S047,J010,0.9357,93.57,3,4,False,NO_MATCH,"[1.0, 0.7429, 1.0, 1.0]",Student does not meet the required threshold for: django.
+S047,J011,0.92,92.0,2,4,False,NO_MATCH,"[1.0, 0.9067, 0.7733, 1.0]","Student does not meet the required threshold for: sql, cloud."
+S047,J012,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S047,J013,0.9064,90.64,1,3,False,NO_MATCH,"[0.9067, 0.8125, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S047,J014,0.8652,86.52,1,4,False,NO_MATCH,"[0.9333, 0.6875, 0.84, 1.0]","Student does not meet the required threshold for: python, nlp, machine_learning."
+S047,J015,0.92,92.0,2,4,False,NO_MATCH,"[0.9333, 0.7467, 1.0, 1.0]","Student does not meet the required threshold for: python, fastapi."
+S047,J016,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S047,J017,0.9667,96.67,2,4,False,NO_MATCH,"[1.0, 0.9, 0.9667, 1.0]","Student does not meet the required threshold for: machine_learning, cloud."
+S047,J018,0.9417,94.17,2,4,False,NO_MATCH,"[1.0, 0.9, 0.8667, 1.0]","Student does not meet the required threshold for: machine_learning, data_analysis."
+S047,J019,0.9542,95.42,1,3,False,NO_MATCH,"[0.9625, 0.9, 1.0]","Student does not meet the required threshold for: javascript, react."
+S047,J020,0.8687,86.87,1,5,False,NO_MATCH,"[0.875, 0.84, 0.8, 0.8286, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S048,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S048,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S048,J003,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S048,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S048,J005,0.9438,94.38,1,3,False,NO_MATCH,"[0.96, 0.8714, 1.0]","Student does not meet the required threshold for: javascript, react."
+S048,J006,0.9511,95.11,2,3,False,NO_MATCH,"[0.8533, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S048,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S048,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S048,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S048,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S048,J011,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S048,J012,0.9743,97.43,4,5,False,NO_MATCH,"[1.0, 0.8714, 1.0, 1.0, 1.0]",Student does not meet the required threshold for: react.
+S048,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S048,J014,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S048,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S048,J016,0.9333,93.33,2,3,False,NO_MATCH,"[0.8, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S048,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S048,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S048,J019,0.8875,88.75,1,3,False,NO_MATCH,"[0.9, 0.7625, 1.0]","Student does not meet the required threshold for: javascript, react."
+S048,J020,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S049,J001,0.9188,91.88,2,4,False,NO_MATCH,"[0.9286, 1.0, 0.7467, 1.0]","Student does not meet the required threshold for: python, machine_learning."
+S049,J002,0.9426,94.26,2,4,False,NO_MATCH,"[1.0, 0.9571, 0.8133, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S049,J003,0.8455,84.55,1,4,False,NO_MATCH,"[0.9286, 0.8, 0.6533, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp."
+S049,J004,0.8707,87.07,2,5,False,NO_MATCH,"[0.8667, 0.6714, 1.0, 0.8154, 1.0]","Student does not meet the required threshold for: python, fastapi, cloud."
+S049,J005,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S049,J006,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S049,J007,0.846,84.6,1,4,False,NO_MATCH,"[0.8125, 0.7, 0.8714, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S049,J008,0.7965,79.65,1,5,False,NO_MATCH,"[0.8125, 0.7467, 0.7, 0.7231, 1.0]","Student does not meet the required threshold for: python, machine_learning, nlp, fastapi."
+S049,J009,0.8901,89.01,0,4,False,NO_MATCH,"[0.9286, 0.9571, 0.8615, 0.8133]","Student does not meet the required threshold for: python, sql, machine_learning, data_analysis."
+S049,J010,0.8893,88.93,2,4,False,NO_MATCH,"[0.9286, 0.6286, 1.0, 1.0]","Student does not meet the required threshold for: python, django."
+S049,J011,0.8668,86.68,0,4,False,NO_MATCH,"[0.9286, 0.8933, 0.7067, 0.9385]","Student does not meet the required threshold for: python, sql, cloud, data_analysis."
+S049,J012,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S049,J013,0.8853,88.53,1,3,False,NO_MATCH,"[0.8933, 0.7625, 1.0]","Student does not meet the required threshold for: sql, data_analysis."
+S049,J014,0.7911,79.11,0,4,False,NO_MATCH,"[0.8667, 0.6125, 0.7467, 0.9385]","Student does not meet the required threshold for: python, nlp, machine_learning, data_analysis."
+S049,J015,0.8734,87.34,2,4,False,NO_MATCH,"[0.8667, 0.6267, 1.0, 1.0]","Student does not meet the required threshold for: python, fastapi."
+S049,J016,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S049,J017,0.903,90.3,1,4,False,NO_MATCH,"[0.9286, 0.8, 0.8833, 1.0]","Student does not meet the required threshold for: python, machine_learning, cloud."
+S049,J018,0.8855,88.55,1,4,False,NO_MATCH,"[0.9286, 0.8, 0.8133, 1.0]","Student does not meet the required threshold for: python, machine_learning, data_analysis."
+S049,J019,0.9792,97.92,2,3,False,NO_MATCH,"[1.0, 0.9375, 1.0]",Student does not meet the required threshold for: react.
+S049,J020,0.7975,79.75,1,5,False,NO_MATCH,"[0.8125, 0.7467, 0.6714, 0.7571, 1.0]","Student does not meet the required threshold for: python, machine_learning, fastapi, cloud."
+S050,J001,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S050,J002,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S050,J003,0.9967,99.67,3,4,False,NO_MATCH,"[1.0, 1.0, 0.9867, 1.0]",Student does not meet the required threshold for: nlp.
+S050,J004,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S050,J005,0.8978,89.78,1,3,False,NO_MATCH,"[0.8933, 0.8, 1.0]","Student does not meet the required threshold for: javascript, react."
+S050,J006,0.9289,92.89,2,3,False,NO_MATCH,"[0.7867, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S050,J007,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S050,J008,1.0,100.0,5,5,True,MATCH,"[1.0, 1.0, 1.0, 1.0, 1.0]",Student meets all 5 required skill thresholds.
+S050,J009,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S050,J010,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S050,J011,0.98,98.0,3,4,False,NO_MATCH,"[1.0, 1.0, 0.92, 1.0]",Student does not meet the required threshold for: cloud.
+S050,J012,0.9514,95.14,3,5,False,NO_MATCH,"[0.9571, 0.8, 1.0, 1.0, 1.0]","Student does not meet the required threshold for: javascript, react."
+S050,J013,1.0,100.0,3,3,True,MATCH,"[1.0, 1.0, 1.0]",Student meets all 3 required skill thresholds.
+S050,J014,0.9812,98.12,3,4,False,NO_MATCH,"[1.0, 0.925, 1.0, 1.0]",Student does not meet the required threshold for: nlp.
+S050,J015,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S050,J016,0.9125,91.25,2,3,False,NO_MATCH,"[0.7375, 1.0, 1.0]",Student does not meet the required threshold for: java.
+S050,J017,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S050,J018,1.0,100.0,4,4,True,MATCH,"[1.0, 1.0, 1.0, 1.0]",Student meets all 4 required skill thresholds.
+S050,J019,0.8458,84.58,1,3,False,NO_MATCH,"[0.8375, 0.7, 1.0]","Student does not meet the required threshold for: javascript, react."
+S050,J020,0.9971,99.71,4,5,False,NO_MATCH,"[1.0, 1.0, 1.0, 0.9857, 1.0]",Student does not meet the required threshold for: cloud.

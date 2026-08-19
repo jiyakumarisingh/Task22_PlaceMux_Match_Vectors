@@ -1,0 +1,27 @@
+{
+    "dataset": {
+        "total_matches_evaluated": 1000,
+        "positive_cases": 402,
+        "negative_cases": 598
+    },
+    "model": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positive_rate": 0.0,
+        "true_negative": 598,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_positive": 402
+    },
+    "baseline": {
+        "accuracy": 0.9,
+        "precision": 0.8008,
+        "recall": 1.0,
+        "false_positive_rate": 0.1672,
+        "true_negative": 498,
+        "false_positive": 100,
+        "false_negative": 0,
+        "true_positive": 402
+    }
+}

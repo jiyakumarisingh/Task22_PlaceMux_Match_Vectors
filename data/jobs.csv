@@ -1,0 +1,21 @@
+job_id,company,title,description
+J001,TechNova,Junior ML Engineer,Build and maintain machine learning models using Python and SQL
+J002,DataSphere,Data Analyst,Analyse business datasets using SQL Python and data analysis tools
+J003,AIWorks,NLP Engineer,Develop NLP pipelines and machine learning solutions
+J004,CloudCore,Python Backend Developer,Develop backend services using Python FastAPI and cloud platforms
+J005,WebMatrix,Frontend Developer,Build frontend applications using JavaScript and React
+J006,CodeCraft,Java Developer,Develop enterprise applications using Java and Git
+J007,InsightLabs,Machine Learning Engineer,Train evaluate and deploy machine learning models
+J008,NextGenAI,AI Engineer,Build AI solutions using Python machine learning NLP and FastAPI
+J009,DataBridge,Junior Data Scientist,Perform data analysis and build predictive models
+J010,DevStack,Django Developer,Develop web applications using Python Django SQL and Git
+J011,CloudNova,Cloud Data Engineer,Build cloud based data pipelines using Python SQL and cloud technologies
+J012,AppForge,Full Stack Developer,Build applications using JavaScript React Python and SQL
+J013,SmartAnalytics,Business Data Analyst,Analyse datasets and generate insights using SQL and data analysis
+J014,LanguageAI,NLP Data Scientist,Develop NLP and machine learning models using Python
+J015,BackendHub,FastAPI Developer,Create scalable APIs using Python FastAPI SQL and Git
+J016,EnterpriseSoft,Java Software Engineer,Build software systems using Java SQL and Git
+J017,VisionTech,Junior AI Developer,Develop AI applications using Python machine learning and cloud services
+J018,DataPulse,Data Science Associate,Perform machine learning and data analysis using Python and SQL
+J019,ReactWorks,React Developer,Develop modern web interfaces using JavaScript React and Git
+J020,IntelliCore,ML Platform Engineer,Build machine learning services using Python FastAPI cloud and Git
